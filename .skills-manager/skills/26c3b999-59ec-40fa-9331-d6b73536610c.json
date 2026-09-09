@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26c3b999-59ec-40fa-9331-d6b73536610c",
+  "path": ".agents/skills/pinia",
+  "path_key": ".agents/skills/pinia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

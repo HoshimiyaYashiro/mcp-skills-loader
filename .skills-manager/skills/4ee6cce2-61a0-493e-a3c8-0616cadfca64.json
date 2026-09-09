@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ee6cce2-61a0-493e-a3c8-0616cadfca64",
+  "path": ".agents/skills/naive-ui",
+  "path_key": ".agents/skills/naive-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

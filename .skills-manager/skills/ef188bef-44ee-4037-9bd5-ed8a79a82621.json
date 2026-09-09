@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef188bef-44ee-4037-9bd5-ed8a79a82621",
+  "path": ".agents/skills/unocss",
+  "path_key": ".agents/skills/unocss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6316c43d-df5d-4f32-969e-33c492b7bfdb",
+  "path": ".agents/skills/vue-router-best-practices",
+  "path_key": ".agents/skills/vue-router-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

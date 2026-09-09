@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b3fcb9f-05d0-4f72-92c2-912040d6cec8",
+  "path": ".agents/skills/vue-i18n-skilld",
+  "path_key": ".agents/skills/vue-i18n-skilld",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22091b6d-22a9-4e32-834a-0c35b1275aec",
+  "path": ".agents/skills/vueuse-functions",
+  "path_key": ".agents/skills/vueuse-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

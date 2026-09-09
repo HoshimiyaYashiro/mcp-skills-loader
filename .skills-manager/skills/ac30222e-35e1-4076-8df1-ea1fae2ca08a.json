@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac30222e-35e1-4076-8df1-ea1fae2ca08a",
+  "path": ".agents/skills/tanstack-vue-query-skilld",
+  "path_key": ".agents/skills/tanstack-vue-query-skilld",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
