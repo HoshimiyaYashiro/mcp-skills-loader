@@ -3,5 +3,10 @@
   "scenario_id": "56b96709-a073-4c27-ad54-2f73ef1f34a7",
   "skill_id": "ef188bef-44ee-4037-9bd5-ed8a79a82621",
   "sort_order": 6,
-  "tools": {}
+  "tools": {
+    "antigravity": true,
+    "claude_code": true,
+    "gemini_cli": true,
+    "github_copilot": true
+  }
 }
